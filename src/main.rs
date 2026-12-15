@@ -1,4 +1,5 @@
 use bevy::prelude::*;
+use bevy::window::PrimaryWindow;
 
 #[derive(Resource)]
 struct Art { atlas: Handle<Image>, layout: Handle<TextureAtlasLayout> }
