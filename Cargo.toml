@@ -1,0 +1,24 @@
+[package]
+name = "scrap-yard-game"
+version = "0.1.0"
+edition = "2024"
+description = "A top-down pixel-art vehicle salvage yard simulator"
+license = "MIT"
+
+[dependencies]
+bevy = { version = "0.18", default-features = false, features = [
+  "2d", "png", "webp", "default_font", "x11", "wayland", "web", "webgpu"
+] }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+wasm-bindgen = "0.2"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

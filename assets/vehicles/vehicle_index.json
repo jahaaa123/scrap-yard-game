@@ -1,0 +1,14 @@
+[
+  {"index":0,"family":"Sedan","colour":"Blue","condition":"clean","source":"SEDAN TOPDOWN/Blue/Blue_SEDAN_CLEAN_8D_000-sheet.png","slug":"sedan"},
+  {"index":1,"family":"Sedan","colour":"Blue","condition":"wreck","source":"Wreckage/Abandoned/Sedan/Blue/Blue_SEDAN_Wreck_000-sheet.png","slug":"sedan"},
+  {"index":2,"family":"Pickup","colour":"Red","condition":"clean","source":"PICKUP TOPDOWN/Red/Red_PICKUP_CLEAN_8D_000-sheet.png","slug":"pickup"},
+  {"index":3,"family":"Pickup","colour":"Red","condition":"wreck","source":"Wreckage/Abandoned/Pickup/Red/Red_PICKUP_Wreckl_000-sheet.png","slug":"pickup"},
+  {"index":4,"family":"Medium Truck","colour":"White","condition":"clean","source":"MEDIUM TRUCK TOPDOWN/White/White_MEDIUMTRUCK_CLEAN_8D_000-sheet.png","slug":"medium_truck"},
+  {"index":5,"family":"Medium Truck","colour":"White","condition":"wreck","source":"Wreckage/Abandoned/Medium Truck/White/White_MEDIUMTRUCK_Wreck_000-sheet.png","slug":"medium_truck"},
+  {"index":6,"family":"SUV","colour":"Green","condition":"clean","source":"SUV TOPDOWN/Green/Green_SUV_CLEAN_8D_000-sheet.png","slug":"suv"},
+  {"index":7,"family":"SUV","colour":"Green","condition":"wreck","source":"Wreckage/Abandoned/SUV/Green/Green_SUV_Wreck_000-sheet.png","slug":"suv"},
+  {"index":8,"family":"Sport","colour":"Yellow","condition":"clean","source":"SPORT TOPDOWN/Yellow/Yellow_SPORT_CLEAN_8D_000-sheet.png","slug":"sports_car"},
+  {"index":9,"family":"Sport","colour":"Yellow","condition":"wreck","source":"Wreckage/Abandoned/Sport/Yellow/Yellow_SPORT_Wreck_000-sheet.png","slug":"sports_car"},
+  {"index":10,"family":"Box Truck","colour":"Brown","condition":"clean","source":"BOX TRUCK TOPDOWN/Brown/Brown_BOXTRUCK_CLEAN_8D_000-sheet.png","slug":"box_truck"},
+  {"index":11,"family":"Box Truck","colour":"Brown","condition":"wreck","source":"Wreckage/Abandoned/Box Truck/Brown/Brown_BOXTRUCK_Wreck_000-sheet.png","slug":"box_truck"}
+]
