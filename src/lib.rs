@@ -255,22 +255,23 @@ fn spawn_hud(commands: &mut Commands) {
         .spawn((
             Node {
                 position_type: PositionType::Absolute,
-                left: Val::Percent(27.0),
-                top: Val::Percent(42.0),
-                width: Val::Percent(46.0),
-                padding: UiRect::all(Val::Px(16.0)),
+                left: Val::Percent(30.0),
+                top: Val::Px(70.0),
+                width: Val::Percent(40.0),
+                height: Val::Px(30.0),
+                padding: UiRect::all(Val::Px(4.0)),
                 align_items: AlignItems::Center,
                 justify_content: JustifyContent::Center,
                 ..default()
             },
-            BackgroundColor(Color::srgba(0.025, 0.035, 0.03, 0.82)),
+            BackgroundColor(Color::srgba(0.025, 0.035, 0.03, 0.0)),
             ZIndex(20),
         ))
         .with_children(|panel| {
             panel.spawn((
                 Text::new("DODGE THE TRAFFIC  •  NEAR MISSES GIVE BONUS POINTS"),
                 TextFont {
-                    font_size: 20.0,
+                    font_size: 15.0,
                     ..default()
                 },
                 TextColor(Color::srgb(0.96, 0.91, 0.72)),
