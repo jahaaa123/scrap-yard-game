@@ -1,0 +1,16 @@
+import { defineConfig } from "vite";
+
+export default defineConfig({
+  base: process.env.GITHUB_ACTIONS ? "/scrap-yard-game/" : "/",
+  publicDir: "public",
+  server: {
+    host: "0.0.0.0",
+    port: 5173,
+    strictPort: true
+  },
+  build: {
+    target: "esnext",
+    outDir: "dist",
+    emptyOutDir: true
+  }
+});

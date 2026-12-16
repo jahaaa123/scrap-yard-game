@@ -5,6 +5,13 @@ edition = "2024"
 description = "A top-down pixel-art vehicle salvage yard simulator"
 license = "MIT"
 
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "scrap-yard-game"
+path = "src/main.rs"
+
 [dependencies]
 bevy = { version = "0.18", default-features = false, features = [
   "2d", "png", "webp", "default_font", "x11", "wayland", "web", "webgpu"

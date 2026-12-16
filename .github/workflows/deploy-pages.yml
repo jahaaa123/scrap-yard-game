@@ -15,15 +15,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: wasm32-unknown-unknown
       - uses: Swatinem/rust-cache@v2
-      - name: Install Trunk
-        run: cargo install trunk --locked
+      - name: Install wasm-pack
+        run: cargo install wasm-pack --locked
+      - name: Install npm dependencies
+        run: npm install
+      - name: Build WebAssembly and Vite app
+        run: npm run build
       - uses: actions/configure-pages@v5
-      - name: Build WebGPU game
-        run: trunk build --release --public-url "/scrap-yard-game/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
